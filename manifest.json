@@ -11,7 +11,7 @@
   "lang": "es-CL",
   "icons": [
     {
-      "src": "logo-fhollken.png",
+      "src": "ORIGINAL-logo-fhollken.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -20,7 +20,7 @@
   "categories": ["business", "technology", "shopping"],
   "screenshots": [
     {
-      "src": "logo-fhollken.png",
+      "src": "ORIGINAL-logo-fhollken.png",
       "sizes": "512x512",
       "type": "image/png",
       "form_factor": "wide",
